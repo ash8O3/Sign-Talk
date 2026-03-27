@@ -1,0 +1,5 @@
+{
+  "name": "SignTalk Live",
+  "description": "Real-time sign language translation using Gemini Live API.",
+  "requestFramePermissions": ["camera", "microphone"]
+}
